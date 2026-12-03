@@ -1,0 +1,23 @@
+name: riig3n_sounds
+description: RiiG3N's own sounds (Deep Velvet set) - ringing tone, ringback, message tone and call ended. Resources only, no code that runs.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.riig3n.sounds
+        pluginClass: Riig3nSoundsPlugin
+  assets:
+    - assets/audios/riig3n_ringback.wav
+    - assets/audios/riig3n_ringing.wav
+    - assets/audios/riig3n_call_ended.wav

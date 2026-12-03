@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Release shrinking never removes the two sounds (looked up by name).
+     Unique file name so it can't collide with another library's res/raw/keep.xml. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@raw/riig3n_ringing,@raw/riig3n_message" />
